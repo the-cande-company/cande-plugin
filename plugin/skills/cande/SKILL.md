@@ -9,7 +9,7 @@ Cande hosts sites built with Claude Code and handles the handoff to the client: 
 
 ## Before anything
 
-- Check that the command exists: `cande --help`. If it is missing, tell the user to install it with `npm install -g cande` (Node 20 or newer). Don't install it yourself without asking, and never run `npx cande`.
+- Check that the command exists: `cande --help`. If it is missing, tell the user to install it with `npm install -g @withcande/cande` (Node 20 or newer). Don't install it yourself without asking, and never run `npx cande`.
 - If a command says "Not signed in", ask the user to run `cande login` in their own terminal. It opens their browser and emails a sign-in link. Never ask for the token in the chat.
 - A folder linked to Cande has `.cande/site.json`. Run commands from the site's folder, or pass the folder as the last argument.
 

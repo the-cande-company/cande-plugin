@@ -7,7 +7,7 @@ A Claude Code plugin that knows how to work with Cande: deploy a site, show a li
 1. Install the `cande` command (needs Node 20 or newer):
 
    ```bash
-   npm install -g cande
+   npm install -g @withcande/cande
    ```
 
 2. Sign in once: `cande login` (opens the browser and emails a sign-in link).
