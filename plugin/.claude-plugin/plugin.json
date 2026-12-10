@@ -1,0 +1,8 @@
+{
+  "name": "cande",
+  "version": "0.1.0",
+  "description": "Deploy sites to Cande, show a live draft while you work, fix your client's comments and keep the site's memory (CANDE.md).",
+  "author": { "name": "The Cande Company" },
+  "homepage": "https://withcande.com",
+  "keywords": ["hosting", "preview", "client", "comments", "handoff"]
+}

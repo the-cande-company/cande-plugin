@@ -1,0 +1,13 @@
+{
+  "name": "cande",
+  "owner": { "name": "The Cande Company" },
+  "metadata": { "description": "Cande for Claude Code: deploy, live drafts, client comments and site memory." },
+  "plugins": [
+    {
+      "name": "cande",
+      "source": "./plugin",
+      "description": "Deploy sites to Cande, show a live draft while you work, fix your client's comments and keep the site's memory (CANDE.md).",
+      "version": "0.1.0"
+    }
+  ]
+}
