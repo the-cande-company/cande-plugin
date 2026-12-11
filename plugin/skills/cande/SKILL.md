@@ -49,7 +49,7 @@ To work through them:
 2. Find each element in the code by its text, selector or source line, and make the change. If they were on tablet or phone, the fix probably belongs in a media query for that size.
 3. When a comment is unclear or asks for something you shouldn't decide (a price, a legal text, a new photo), don't guess: suggest a reply and, once the user agrees, send it with `cande comments reply <n> "..."`.
 4. Deploy once for all of them: `cande deploy --note "Fixes from the client's comments"`.
-5. Mark them: `cande comments fixed 3 4 7 --note "what you changed, in plain words for the client"`. The client gets an email asking them to check. Don't use `resolve`: that's for the client or for comments that need nothing.
+5. Mark them: `cande comments fixed 3 4 7 --note "what you changed, in plain words for the client"`. The client sees it marked fixed on the canvas and can check it. Don't use `resolve`: that's for the client or for comments that need nothing.
 
 Replies and "fixed" notes are read by the client, so write them plainly, without code words.
 
@@ -76,7 +76,7 @@ On the canvas, the owner and editors change the site by asking Claude (clients o
 
 - `cande share`: the link the client opens to look at every screen size and comment, with no account.
 - `cande status`: version, client link, approval, publish state, editors.
-- `cande remix`: a link that gives the client their own copy of the site in their own Cande account (Framer-style). The designer keeps theirs, and the client can add the designer as an editor.
+- `cande remix`: a link that gives the client their own copy of the site in their own Cande account (Framer-style): the version they approved, or the newest if nothing is approved. Once it is on, the client's link shows "Make it yours" after they approve. The designer keeps theirs, and the client can add the designer as an editor.
 - `cande domain add www.example.com`, then `cande publish`: the owner connects the domain and puts a version live.
 
 `publish`, `unpublish`, `remix`, `share --off`, `editors add/remove` and `deploy --force` affect what the client or the public sees. Run them only when the user asks for that specific action.
